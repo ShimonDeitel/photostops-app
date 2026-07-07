@@ -1,0 +1,50 @@
+name: photostops
+options:
+  bundleIdPrefix: com.shimondeitel
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    DEVELOPMENT_TEAM: W7Q885Q59C
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+targets:
+  photostops:
+    type: application
+    platform: iOS
+    sources: [photostops]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shimondeitel.photostops
+        INFOPLIST_FILE: photostops/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1,2"
+    info:
+      path: photostops/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        CFBundleDisplayName: Roadside Photo Log
+  photostopsTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [photostopsTests]
+    dependencies:
+      - target: photostops
+  photostopsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [photostopsUITests]
+    dependencies:
+      - target: photostops
+schemes:
+  photostops:
+    build:
+      targets:
+        photostops: all
+    test:
+      targets:
+        - photostopsTests
+        - photostopsUITests

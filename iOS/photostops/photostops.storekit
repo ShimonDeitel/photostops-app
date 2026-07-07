@@ -1,0 +1,27 @@
+{
+  "identifier": "Configuration",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "100000010",
+      "localizations": [
+        {
+          "description": "Unlimited spots, map pin view, and revisit reminders",
+          "displayName": "Roadside Photo Log Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "photostops_pro",
+      "referenceName": "Roadside Photo Log Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
